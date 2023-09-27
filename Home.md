@@ -16,14 +16,14 @@ O problema a ser resolvido pelo projeto "Money Manager" é a dificuldade que mui
 
 ### Funcionalidades Principais
 
-* Gestão de Contas de Usuário: Permite aos usuários criar e gerenciar contas pessoais com informações como nome, email e avatar.
+* **Gestão de Contas de Usuário:** Permite aos usuários criar e gerenciar contas pessoais com informações como nome, email e avatar.
 
-* Registro de Receitas Mensais: Permite que os usuários insiram suas receitas mensais, fornecendo uma visão clara de suas entradas de dinheiro.
+* **Registro de Receitas Mensais:** Permite que os usuários insiram suas receitas mensais, fornecendo uma visão clara de suas entradas de dinheiro.
 
-* Gerenciamento de Despesas: Permite o registro detalhado de despesas, incluindo valor, data, descrição, categoria e forma de pagamento.
+* **Gerenciamento de Despesas:** Permite o registro detalhado de despesas, incluindo valor, data, descrição, categoria e forma de pagamento.
 
-* Controle de Cartões de Crédito e Débito: Permite que os usuários adicionem informações sobre cartões de crédito e débito, incluindo limites (para cartões de crédito) e saldos atuais (para cartões de débito).
+* **Controle de Cartões de Crédito e Débito:** Permite que os usuários adicionem informações sobre cartões de crédito e débito, incluindo limites (para cartões de crédito) e saldos atuais (para cartões de débito).
 
-* Divisão de Despesas em Parcelas: Calcula automaticamente parcelas subsequentes para despesas parceladas em cartão de crédito e as inclui nas faturas futuras.
+* **Divisão de Despesas em Parcelas:** Calcula automaticamente parcelas subsequentes para despesas parceladas em cartão de crédito e as inclui nas faturas futuras.
 
 
