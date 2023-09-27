@@ -1,8 +1,5 @@
-# Controle de Gastos
-Projeto criado na disciplina de Projeto Integrador II.
+# Money Manager
 
-## Equipe:
-* Ana Larissa
-* Antonio Everton
-* Lemuel Santana
-* Wagner Vasconcelos
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Capa%20WIKI%20-%20MoneyManager.png)
+
+Projeto criado na disciplina de Projeto Integrador II.
