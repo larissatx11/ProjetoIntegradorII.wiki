@@ -7,7 +7,7 @@
 
 
 ## Equipe
-* Ana Larissa
-* Antonio Everton
-* Lemuel Santana
-* Wagner Vasconcelos
+* Ana Larissa - 4º Semestre de Ciência da Computação
+* Antonio Everton - 4º Semestre de Ciência da Computação
+* Lemuel Santana - 4º Semestre de Ciência da Computação
+* Wagner Vasconcelos - 4º Semestre de Ciência da Computação
