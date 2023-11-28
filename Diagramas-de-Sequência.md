@@ -38,4 +38,23 @@
 ![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20CATEGORIA/DeletarCategoria.png)
 
 ## RECEITA
+
+### Cadastrar Receita
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20RECEITA/CadastrarReceita.png)
+
+### Atualizar Receita
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20RECEITA/AtualizarReceita.png)
+
+### Deletar Receita
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20RECEITA/DeletarReceita.png)
+
 ## DESPESA
+
+### Cadastrar Despesa
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20DESPESA/AdicionarDespesa.png)
+
+### Atualizar Despesa
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20DESPESA/AtualizarDespesa.png)
+
+### Deletar Despesa
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagramas%20de%20Sequ%C3%AAncia/CRUD%20DESPESA/DeletarDespesa.png)
