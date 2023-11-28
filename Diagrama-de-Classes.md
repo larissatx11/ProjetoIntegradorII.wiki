@@ -1,0 +1,1 @@
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagrama%20de%20Classes/DiagramaDeClasses.png)
