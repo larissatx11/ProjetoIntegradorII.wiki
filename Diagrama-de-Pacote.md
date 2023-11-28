@@ -1,0 +1,1 @@
+![](https://github.com/larissatx11/ProjetoIntegradorII/blob/main/Diagramas%20UML/Diagrama%20de%20Pacote/Diagrama%20de%20pacote.png)
